@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Llankay Bienestar · Quiromasaje, Reiki y Terapia de Sonido en Maçanet de la Selva</title>
+<meta name="description" content="Vuelve a tu centro. Quiromasaje terapéutico, terapia de sonido con cuencos tibetanos, Reiki, piedras calientes, Lomi Lomi, shiatsu y más en Maçanet de la Selva (Girona).">
+<meta property="og:title" content="Llankay Bienestar · Vuelve a tu centro">
+<meta property="og:description" content="Quiromasaje terapéutico, terapia de sonido, Reiki y rituales de bienestar en Maçanet de la Selva.">
+<meta property="og:image" content="img/01.jpg">
+<meta name="theme-color" content="#2b1a3d">
+<style>
+:root{--bg:#fbf7f1;--ink:#2a2230;--soft:#6b6173;--violet:#3a2152;--gold:#c79a4b;--green:#25d366;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:18px}
+h1,h2,h3{line-height:1.2;font-weight:700}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(160deg,#2b1a3d 0%,#4a2a63 55%,#7a4a7c 100%);color:#fff;text-align:center;padding:56px 0 64px}
+.hero .tag{display:inline-block;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:#e8cf9a;margin-bottom:18px;font-family:Arial,sans-serif}
+.hero h1{font-size:2.15rem;margin-bottom:18px}
+.hero p{font-size:1.1rem;color:#eadff2;margin-bottom:28px}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;padding:16px 28px;border-radius:50px;font-size:1.05rem;box-shadow:0 6px 18px rgba(37,211,102,.35);transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.small{padding:11px 20px;font-size:.95rem;box-shadow:none}
+.hero .note{margin-top:14px;font-size:.85rem;color:#cdbbdc;font-family:Arial,sans-serif}
+.hero-img{margin:34px auto 0;max-width:520px;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.hero-img img{width:100%;display:block}
+section{padding:46px 0}
+section h2{font-size:1.65rem;text-align:center;margin-bottom:22px;color:var(--violet)}
+section p{margin-bottom:16px}
+.lead{font-size:1.15rem}
+.alt{background:#f2eaf6}
+.pain{list-style:none;margin:18px 0}
+.pain li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid #e6dcec}
+.pain li:before{content:"✦";position:absolute;left:4px;color:var(--gold)}
+.benefits{display:grid;gap:14px;margin-top:20px}
+.benefits div{background:var(--card);border-radius:14px;padding:18px 20px;box-shadow:0 2px 10px rgba(58,33,82,.08)}
+.benefits b{display:block;color:var(--violet);margin-bottom:4px}
+.cat{text-align:center;color:var(--soft);margin-bottom:26px;font-style:italic}
+.card{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 4px 18px rgba(58,33,82,.1);margin-bottom:26px}
+.card img{width:100%;height:260px;object-fit:cover;display:block}
+.card .ph{height:130px;background:linear-gradient(135deg,#3a2152,#7a4a7c);display:flex;align-items:center;justify-content:center;color:#e8cf9a;font-size:2.6rem}
+.card .body{padding:20px 22px 24px}
+.card h3{font-size:1.3rem;color:var(--violet);margin-bottom:4px}
+.card .dur{font-family:Arial,sans-serif;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;font-weight:700}
+.card p{font-size:1rem;color:#3d3447;margin-bottom:14px}
+.card details summary{cursor:pointer;color:var(--violet);font-family:Arial,sans-serif;font-size:.9rem;font-weight:700;margin-bottom:10px}
+.card .btn{margin-top:6px}
+.badge{display:inline-block;background:var(--violet);color:#fff;font-family:Arial,sans-serif;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:20px;margin-bottom:8px}
+.steps{counter-reset:s;list-style:none}
+.steps li{counter-increment:s;padding:14px 0 14px 54px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:0;top:12px;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#fff;font-family:Arial,sans-serif;font-weight:700;display:flex;align-items:center;justify-content:center}
+.info{background:var(--card);border-radius:16px;padding:22px;box-shadow:0 2px 10px rgba(58,33,82,.08);font-family:Arial,sans-serif;font-size:.98rem}
+.info p{margin-bottom:8px}
+.info a{color:var(--violet)}
+.final{background:linear-gradient(160deg,#2b1a3d,#4a2a63);color:#fff;text-align:center;padding:56px 0}
+.final h2{color:#fff}
+.final p{color:#eadff2}
+details.faq{background:var(--card);border-radius:12px;padding:14px 18px;margin-bottom:10px;box-shadow:0 2px 8px rgba(58,33,82,.07)}
+details.faq summary{cursor:pointer;font-weight:700;color:var(--violet)}
+details.faq p{margin:10px 0 0;font-size:1rem}
+footer{text-align:center;font-family:Arial,sans-serif;font-size:.8rem;color:var(--soft);padding:28px 20px 110px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(43,26,61,.96);padding:10px 14px;text-align:center;z-index:50}
+.sticky .btn{display:block;max-width:420px;margin:0 auto;padding:13px 18px}
+@media(min-width:700px){.hero h1{font-size:2.8rem}.card img{height:340px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Llankay Bienestar · Maçanet de la Selva</span>
+    <h1>Tu cuerpo lleva meses pidiéndote una pausa. Hoy puedes dársela.</h1>
+    <p>Quiromasaje terapéutico, terapia de sonido con cuencos tibetanos, Reiki y rituales de piedras calientes para soltar tensión, dolor y estrés, y volver a sentirte ligero/a.</p>
+    <a class="btn" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20vi%20tu%20p%C3%A1gina%20de%20Llankay%20Bienestar%20y%20quiero%20reservar%20una%20sesi%C3%B3n" target="_blank" rel="noopener">💬 Reservar mi sesión por WhatsApp</a>
+    <div class="note">Respuesta directa por WhatsApp · Sin formularios</div>
+    <div class="hero-img"><img src="img/01.jpg" alt="Ritual Armonía Ancestral: terapia de sonido y masaje con piedras calientes"></div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>¿Te suena familiar?</h2>
+    <p class="lead">Llegas a fin de día con la espalda cargada, la mente que no se apaga y la sensación de que ya no recuerdas cuándo fue la última vez que descansaste de verdad.</p>
+    <ul class="pain">
+      <li>Cuello, lumbares o espalda que se contracturan una y otra vez</li>
+      <li>Estrés y ansiedad que se acumulan en el cuerpo</li>
+      <li>Noches en las que cuesta desconectar y dormir</li>
+      <li>Tensiones emocionales que no sabes dónde soltar</li>
+      <li>Ganas de cuidarte… pero sin saber por dónde empezar</li>
+    </ul>
+    <p>No es “cosa tuya”. El cuerpo guarda lo que la mente no alcanza a procesar. Y a veces, lo que necesita no son más pastillas ni más fuerza de voluntad: necesita <b>manos expertas, calor, sonido y presencia</b>.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Qué es Llankay Bienestar</h2>
+    <p class="lead">Un espacio de terapias en Maçanet de la Selva (Girona) donde cada sesión se adapta a lo que tú necesitas ese día. Aquí no hay sesiones de cadena: se trabaja con la técnica justa, a tu ritmo, combinando masaje terapéutico, energía y sonido.</p>
+    <div class="benefits">
+      <div><b>🌿 Un masaje es mucho más que relajar músculos</b>Estimula el sistema linfático y favorece la eliminación de toxinas, baja el estrés, ayuda a regenerar las células y calma dolores.</div>
+      <div><b>🧠 Cuerpo, mente y alma a la vez</b>Se liberan las tensiones emocionales encastradas en el cuerpo, restableciendo el buen flujo energético.</div>
+      <div><b>🎯 Enfocado a lo que más necesitas</b>Lumbalgia, ciática, esguinces, roturas fibrilares, tortícolis, dolor de cabeza o cráneo-cervical: la terapia se dirige a tu zona y tu momento.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Todos los servicios</h2>
+    <p class="cat">Catálogo completo · Elige el que te llame y reserva directo por WhatsApp</p>
+
+    <article class="card">
+      <img src="img/01.jpg" alt="El Ritual 75 o 90 minutos" loading="lazy">
+      <div class="body">
+        <span class="badge">Colección Universe</span>
+        <h3>El Ritual</h3>
+        <div class="dur">75 o 90 minutos</div>
+        <p>Combinación de terapia de sonido y vibración, seguida de masaje con piedras calientes y aromaterapia. La vibración y el sonido te ayudan a entrar en estados Alpha y Beta, bajando el estrés, calmando la mente y quitando bloqueos energético-emocionales.</p>
+        <p>A continuación recibes el masaje con el calor de las piedras volcánicas, una sensación exquisita que va disolviendo los dolores y tensiones acumuladas durante todo el año. Con la aromaterapia, la relajación se hace aún más profunda: vacías la mente, vuelves a tu centro y te quedas con la sensación de estar flotando ✨</p>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20El%20Ritual%20(75%20o%2090%20min)" target="_blank" rel="noopener">Reservar El Ritual</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/13.jpg" alt="Quiromasaje terapéutico" loading="lazy">
+      <div class="body">
+        <h3>Quiromasaje Terapéutico</h3>
+        <div class="dur">Relajante y descontracturante</div>
+        <p>Masaje relajante y descontracturante dedicado a lo que cada persona necesite. Combina con Reiki, aromaterapia y aceites medicinales. Tratamiento de tortícolis, esguinces, lumbalgia, ciática y roturas fibrilares.</p>
+        <details><summary>¿Cómo es el Quiromasaje Terapéutico?</summary>
+        <p>Además de relajar y estimular el buen funcionamiento de cuerpo y mente, se tratan lumbalgia, ciática, esguinces, roturas fibrilares, tortícolis, dolor de cabeza y cráneo-cervical, enfocando la terapia a lo que más necesites.</p></details>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20un%20Quiromasaje%20Terap%C3%A9utico" target="_blank" rel="noopener">Reservar Quiromasaje</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/14.jpg" alt="Terapia de sonido con cuencos tibetanos" loading="lazy">
+      <div class="body">
+        <h3>Terapia de Sonido</h3>
+        <div class="dur">Cuencos tibetanos · Viaje sonoro</div>
+        <p>Los cuencos tibetanos producen un sonido rico en armónicos, con frecuencias que van desde los 250 Hz hasta los 25 kHz. Son tonos puros, sin distorsiones, que producen una relajación casi instantánea y te llevan a estados Alpha y Beta, entrando en estado meditativo. Ideal cuando tienes mucho estrés y ansiedad.</p>
+        <details><summary>¿Qué me aporta este viaje sonoro?</summary>
+        <p>Alivia la ansiedad, la depresión, el insomnio y la hiperactividad. Reduce el dolor y la inflamación de las articulaciones. Refuerza el sistema inmunológico. Produce calma en la mente y en el cuerpo. Desbloquea las emociones. Mejora la concentración y la creatividad. Aumenta la energía y la vitalidad.</p></details>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20Terapia%20de%20Sonido" target="_blank" rel="noopener">Reservar Terapia de Sonido</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/12.jpg" alt="Cuencos tibetanos y Reiki" loading="lazy">
+      <div class="body">
+        <span class="badge">Colección Cuencos Tibetanos + Reiki</span>
+        <h3>Cuencos Tibetanos + Reiki ✨</h3>
+        <div class="dur">Sesión relajante</div>
+        <p>Sesión relajante con las vibraciones de los cuencos tibetanos y cantos armónicos que te preparan para la sesión de Reiki. Ideal para bajar el nivel de estrés, aliviando cuerpo y mente y rearmonizando tu campo energético.</p>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20Cuencos%20Tibetanos%20%2B%20Reiki" target="_blank" rel="noopener">Reservar Cuencos + Reiki</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/04.jpg" alt="Reiki" loading="lazy">
+      <div class="body">
+        <h3>Reiki</h3>
+        <div class="dur">Sanación energética</div>
+        <p>El Reiki es una práctica de origen japonés basada en la imposición de manos, con el fin de restablecer el equilibrio del cuerpo físico, energético y emocional. “Rei” significa energía universal y “ki”, la energía vital que fluye a través de todos los seres vivos.</p>
+        <details><summary>¿Cómo funciona y para qué se utiliza?</summary>
+        <p>Las manos del practicante se colocan suavemente sobre distintas partes del cuerpo, o a poca distancia, para armonizar el flujo de la energía vital. No es un masaje. Se usa como terapia complementaria para promover el bienestar general:</p>
+        <p>• Reducción del estrés y la ansiedad: induce un estado de relajación profunda.<br>• Alivio de dolores: complemento en dolores crónicos.<br>• Mejora del estado de ánimo: libera tensiones emocionales y promueve la paz.<br>• Fortalecimiento del sistema inmunológico: al reducir el estrés, el cuerpo funciona de forma más eficiente.<br>• Apoyo en procesos de recuperación.</p>
+        <p>No sustituye a la medicina tradicional: es una práctica holística que atiende a la persona completa, cuerpo, mente y espíritu.</p></details>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20Reiki" target="_blank" rel="noopener">Reservar Reiki</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/09.jpg" alt="Ritual de masaje con piedras calientes" loading="lazy">
+      <div class="body">
+        <h3>Ritual Masaje con Piedras Calientes</h3>
+        <div class="dur">60 / 75 / 90 minutos</div>
+        <p>Combinando los cuatro elementos en un viaje hasta el interior del alma. Se utilizan piedras volcánicas de basalto, calentadas con la energía del agua para reactivar sus propiedades. También se colocan piedras sobre tus chakras: el calor las reactiva y sientes cómo la energía empieza a fluir por todo el cuerpo.</p>
+        <details><summary>Leer más sobre el ritual</summary>
+        <p>Con el resto de las piedras se realiza un masaje exquisito y gentil: el calor relaja los músculos cansados y tensos, reactivando tu fuego interior y armonizando el espíritu. El aire entra como aromaterapia, rociando las piedras con aceites esenciales que ayudan a relajar la mente y reducir el estrés.</p>
+        <p>Sus beneficios van más allá de un masaje normal: la combinación de aromaterapia, el calor rearmonizador y un masaje gentil pero firme disuelve tensiones acumuladas durante mucho tiempo. Mejora el plano físico, psíquico y vibracional. Al terminar sentirás que flotas. Recupera tu vitalidad. Desde tiempos remotos se dice que el basalto es útil para explorar tu ser interno, estabiliza las emociones y los cambios de humor y te ayuda a ser más resistente bajo presión.</p></details>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20el%20Ritual%20de%20Piedras%20Calientes" target="_blank" rel="noopener">Reservar Piedras Calientes</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/10.jpg" alt="Lomi Lomi hawaiano" loading="lazy">
+      <div class="body">
+        <h3>Lomi Lomi Hawaiano</h3>
+        <div class="dur">60 o 75 minutos</div>
+        <p>El masaje hawaiano es un masaje suave y muy relajante que recorre todo el cuerpo con los antebrazos y las palmas de las manos, simulando olas marinas al ritmo de la música. Concebido como complemento de salud en la filosofía huna, propio de los pueblos aborígenes hawaianos, invoca la energía del amor universal ✨</p>
+        <p><b>Con 75 minutos incluye craneofacial y masaje de pies.</b></p>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20un%20Lomi%20Lomi%20Hawaiano" target="_blank" rel="noopener">Reservar Lomi Lomi</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/08.jpg" alt="Masaje con bambú" loading="lazy">
+      <div class="body">
+        <h3>Masaje con Bambú</h3>
+        <div class="dur">60 / 75 minutos</div>
+        <p>Masaje de origen africano en el que se deslizan cañas de bambú para estimular espalda, piernas, pies y rostro, logrando un efecto relajante y de drenaje linfático. Ideal para remodelar, revitalizar, relajar y promover el detox y el bienestar.</p>
+        <details><summary>Beneficios</summary>
+        <p>Logra un profundo estado de relajación, eliminando tensiones; ayuda a combatir la celulitis, moldear la figura y reducir la linfa; y favorece eliminar toxinas, fortalecer el sistema inmunológico y regenerar los tejidos. También es ideal para deportistas, porque se puede aplicar mucha más presión si se requiere, potenciando fortaleza y elasticidad. Puede ir desde un drenaje suave con aceites esenciales y música hasta un masaje deportivo profundo.</p></details>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20un%20Masaje%20con%20Bamb%C3%BA" target="_blank" rel="noopener">Reservar Masaje con Bambú</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/07.jpg" alt="Shiatsu japonés relax" loading="lazy">
+      <div class="body">
+        <h3>Shiatsu Japonés Relax</h3>
+        <div class="dur">Trabajo de meridianos</div>
+        <p>Trabajando los meridianos y redirigiendo la energía, quitamos bloqueos físicos, energéticos y emocionales. Te hace sentir ligero/a, renovado/a y relajado/a, contribuyendo a que tu energía vuelva a fluir libremente.</p>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20un%20Shiatsu%20Japon%C3%A9s%20Relax" target="_blank" rel="noopener">Reservar Shiatsu</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/06.jpg" alt="Reflexología" loading="lazy">
+      <div class="body">
+        <h3>Reflexología</h3>
+        <div class="dur">Manos, pies y rostro</div>
+        <p>La reflexología actúa como un tratamiento relajante: favorece la circulación sanguínea, reduce el estrés, permite la liberación de toxinas, equilibra los diferentes sistemas, disminuye el dolor y revitaliza las energías del cuerpo mediante el masaje en los puntos reflejos de manos, pies y rostro.</p>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20Reflexolog%C3%ADa" target="_blank" rel="noopener">Reservar Reflexología</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="ph">🦴</div>
+      <div class="body">
+        <h3>Terapia Estructural</h3>
+        <div class="dur">Proceso de ~4 sesiones</div>
+        <p>Técnica energética que trabaja con la estructura ósea de la columna: recoloca las vértebras energéticamente y, a través de la respiración, libera el sistema nervioso y, con él, dolencias y el mal funcionamiento de órganos y glándulas. También sirve para limpiar y alinear el aura, ayudando a sanar cuerpo y mente.</p>
+        <p>Se hacen de media unas 4 sesiones, una por semana aproximadamente, y el proceso se va integrando en un año. <b>Incluye seguimiento y realineación anual gratuita.</b></p>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Terapia%20Estructural" target="_blank" rel="noopener">Consultar Terapia Estructural</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/11.jpg" alt="Iron Man masaje deportivo" loading="lazy">
+      <div class="body">
+        <h3>IRON MAN · Masaje Deportivo</h3>
+        <div class="dur">Para deportistas</div>
+        <p>Masaje deportivo pensado para quienes exigen a su cuerpo: preparación, recuperación y descarga muscular para seguir entrenando mejor.</p>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Masaje%20Deportivo%20IRON%20MAN" target="_blank" rel="noopener">Consultar Masaje Deportivo</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="img/02.jpg" alt="Beneficios de un masaje" loading="lazy">
+      <div class="body">
+        <h3>¿Cuáles son los beneficios de un masaje?</h3>
+        <div class="dur">Información</div>
+        <p>Los beneficios de un masaje van mucho más allá de la relajación muscular: estimula el sistema linfático activando la eliminación de toxinas, baja los niveles de estrés, ayuda a regenerar las células, calma dolores, relaja la mente y libera las tensiones emocionales encastradas en el cuerpo, restableciendo el buen flujo energético. Mejora el bienestar en todos los campos: cuerpo, mente y alma ✨</p>
+        <a class="btn small" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20saber%20qu%C3%A9%20masaje%20me%20conviene" target="_blank" rel="noopener">Pregúntame cuál me conviene</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Reservar es muy fácil</h2>
+    <ol class="steps">
+      <li><b>Escríbenos por WhatsApp.</b> Toca el botón verde, el mensaje ya va escrito.</li>
+      <li><b>Cuéntanos qué necesitas.</b> Dolor, estrés, cansancio… te orientamos hacia la terapia adecuada.</li>
+      <li><b>Elige tu día y hora.</b> De lunes a sábado, según el horario.</li>
+      <li><b>Llega, respira y suelta.</b> Del resto nos encargamos nosotros.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details class="faq"><summary>¿Cuánto cuesta cada sesión?</summary><p>Los precios dependen de la terapia y la duración. Escríbenos por WhatsApp y te pasamos la tarifa al momento.</p></details>
+    <details class="faq"><summary>¿Cuánto dura cada terapia?</summary><p>El Ritual dura 75 o 90 min; piedras calientes 60/75/90 min; Lomi Lomi 60 o 75 min; bambú 60/75 min. El resto se adapta a ti.</p></details>
+    <details class="faq"><summary>¿Y si no sé cuál elegir?</summary><p>Cuéntanos cómo te sientes y te recomendamos la terapia o la combinación que mejor encaja contigo.</p></details>
+    <details class="faq"><summary>¿Las terapias sustituyen a la medicina?</summary><p>No. Son terapias complementarias orientadas al bienestar. Ante cualquier dolencia importante, consulta siempre con tu médico.</p></details>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Dónde y cuándo</h2>
+    <div class="info">
+      <p>📍 <b>Maçanet de la Selva</b>, 17412 Girona, España</p>
+      <p>🕒 Lunes a viernes: 10:00 – 19:00<br>🕒 Sábado: 10:00 – 12:00<br>🕒 Domingo: cerrado</p>
+      <p>✉️ <a href="mailto:llankaybienestar@gmail.com">llankaybienestar@gmail.com</a></p>
+      <p>💬 WhatsApp: <a href="https://wa.me/34633279564">+34 633 279 564</a></p>
+      <p>📖 <a href="https://wa.me/c/34633279564" target="_blank" rel="noopener">Ver catálogo en WhatsApp</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Tu cuerpo no puede esperar al “algún día”</h2>
+    <p>Regálate una hora en la que nadie te pide nada. Vuelve a tu centro, suelta lo que cargas y sal sintiendo que flotas.</p>
+    <a class="btn" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20una%20sesi%C3%B3n" target="_blank" rel="noopener">💬 Reservar ahora por WhatsApp</a>
+  </div>
+</section>
+
+<footer>© Llankay Bienestar · Terapias complementarias de bienestar. No sustituyen el consejo médico.</footer>
+
+<div class="sticky"><a class="btn" href="https://wa.me/34633279564?text=Hola%20Axel%2C%20quiero%20reservar%20una%20sesi%C3%B3n" target="_blank" rel="noopener">💬 Reservar por WhatsApp</a></div>
+</body>
+</html>
