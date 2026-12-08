@@ -121,6 +121,19 @@ footer{text-align:center;font-family:Arial,sans-serif;font-size:.8rem;color:var(
 .sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(43,26,61,.96);padding:10px 14px;text-align:center;z-index:50}
 .sticky .btn{display:block;max-width:420px;margin:0 auto;padding:14px 18px}
 
+
+/* quien atiende */
+.host{display:flex;flex-direction:column;align-items:center;text-align:center}
+.host .av{width:170px;height:170px;border-radius:50%;overflow:hidden;border:5px solid var(--gold);box-shadow:0 10px 30px rgba(58,33,82,.25);margin-bottom:16px;position:relative}
+.host .av img{width:100%;height:100%;object-fit:cover;display:block}
+.host .av:after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid rgba(199,154,75,.5);animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+.host h3{font-size:1.6rem;color:var(--violet)}
+.host .role{font-family:Arial,sans-serif;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:700;margin:2px 0 14px}
+.trust{display:grid;gap:10px;margin:18px 0 20px;width:100%;text-align:left}
+.trust div{background:var(--card);border-radius:12px;padding:12px 16px;box-shadow:0 2px 8px rgba(58,33,82,.08);font-family:Arial,sans-serif;font-size:.95rem}
+.trust div:before{content:"✔";color:#25a85a;font-weight:700;margin-right:10px}
+
 /* popup de salida */
 #xp-ov{position:fixed;inset:0;z-index:2147483000;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(10,6,18,.75);backdrop-filter:blur(3px)}
 #xp-ov.on{display:flex;animation:fade .25s ease}
@@ -307,6 +320,24 @@ footer{text-align:center;font-family:Arial,sans-serif;font-size:.8rem;color:var(
     <details class="faq"><summary>¿Cuánto dura cada terapia?</summary><p>El Ritual dura 75 o 90 min; piedras calientes 60/75/90 min; Lomi Lomi 60 o 75 min; bambú 60/75 min. El resto se adapta a ti.</p></details>
     <details class="faq"><summary>¿Y si no sé cuál elegir?</summary><p>Prueba el selector “¿Qué necesitas hoy?” o cuéntanos cómo te sientes y te recomendamos la terapia o la combinación que mejor encaja contigo.</p></details>
     <details class="faq"><summary>¿Las terapias sustituyen a la medicina?</summary><p>No. Son terapias complementarias orientadas al bienestar. Ante cualquier dolencia importante, consulta siempre con tu médico.</p></details>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap reveal host">
+    <h2>Quién te atiende</h2>
+    <div class="av"><img src="img/axel.jpg" alt="Axel, terapeuta de Llankay Bienestar" loading="lazy"></div>
+    <h3>Axel</h3>
+    <div class="role">Terapeuta · Llankay Bienestar</div>
+    <p class="lead">Detrás de cada sesión hay una persona, no una cadena de montaje. Axel te recibe en Maçanet de la Selva y dedica la terapia a lo que tú necesites ese día: quiromasaje, sonido, Reiki o el ritual que mejor encaje contigo.</p>
+    <div class="trust">
+      <div>Atención personal, de tú a tú, en cada sesión</div>
+      <div>Terapias adaptadas a tu dolor, tu estrés y tu momento</div>
+      <div>Quiromasaje, terapia de sonido, Reiki, piedras calientes y más</div>
+      <div>Terapia Estructural con seguimiento y realineación anual gratuita</div>
+      <div>Respondes por WhatsApp y hablas directamente con él</div>
+    </div>
+    <a class="btn small wa" data-wa href="https://wa.me/34633279564?text=Hola%20Axel%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20hablar%20contigo%20antes%20de%20reservar" target="_blank" rel="noopener">Hablar con Axel por WhatsApp</a>
   </div>
 </section>
 
